@@ -11,7 +11,7 @@ map := { "a":"ש","s":"ד", "b":"נ", "c":"ב", "d":"ג"
        , "q":"/", "w":"'", "r":"ר", "t":"א"
        , "u":"ו", "v":"ה", "x":"ס", ";":"ף", "y":"ט", ".":"ץ", "z":"ז" }
 output := ""
-
+StringLower, text, text
 ; ---- loop over each character ----
 Loop, Parse, text
 {
